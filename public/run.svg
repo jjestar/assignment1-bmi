@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <title>Morning run by the lake</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#aacbff"/><stop offset=".58" stop-color="#ffeeda"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffb579"/><stop offset="1" stop-color="#ffe4a7"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#b9defa"/><stop offset="1" stop-color="#75acfa"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="1" x2=".9" y2=".2">
+      <stop stop-color="#ff3d22"/><stop offset="1" stop-color="#ff763b"/>
+    </linearGradient>
+    <path id="tree" d="M0 0C-13-2-13-63 1-118 12-67 16-4 0 0Z"/>
+    <path id="grass" d="M0 0Q-29-29-40-28q7 16 35 33-33-12-46-5Q-31 12-4 9L0 19h4L1 1q16-29 11-44Q0-28 0-5q-4-39-21-53Q-19-25 0 0Z"/>
+    <path id="poppy" d="M0 0Q-13-1-11-14q6 0 8 4 2-8 7-8 1 1 2 7 3-5 8-5Q11 0 0 0Z"/>
+    <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/></filter>
+  </defs>
+  <!-- Sky and distant ridgelines -->
+  <path fill="url(#sky)" d="M0 0h600v600H0z"/>
+  <circle fill="url(#sun)" cx="455" cy="151" r="86"/>
+  <g fill="#fff9ed">
+    <path d="M-5 121c20-2 29-8 43-11 10-28 42-41 61-21 17-6 27 3 33 13 34-1 45 16 72 19z"/>
+    <path d="M391 194q32-8 54-9 8-23 29-15c14-24 42-25 59-6q27-4 41 17l40 12z"/>
+    <path d="M175 90q20-4 27-10 14-18 42 3l38 7zm323-22q26-5 34-13 24-15 42 9l41 4z" opacity=".77"/>
+  </g>
+  <path fill="#344988" d="M374 76q9-3 15 2 5-9 15-9-9 5-14 14-7-6-16-7Zm-40 22q7-2 13 1 5-7 11-6-6 3-10 11-6-5-14-6Zm29-52q-4-5-13-4 11-5 15 1 3-7 13-9-9 5-11 15Z"/>
+  <path fill="#adbaee" d="M-5 172l54 24 35 34 39 9 60 32 69-36 83 17 48-20 57 12 100-35 75 34v132H-5z"/>
+  <path fill="#829cea" d="M0 278l73-12 51-29 39-11 39 18 44 34 42 4 44 24 68-35 22-7 73-47 31-10 37 18 38 8v113H0z"/>
+  <path fill="#7186d7" d="M526 207l-17 32-31 15-15 24-82 47h219v-92l-52-13zm-363 19 35 42 30 16 32 43H82l-57-47z"/>
+  <path fill="#c4d4fc" d="M449 247l46-30 31-10-17 19 2-7-27 17 5-10zM146 231l17-5 39 18 15 13-36-16 5 9-23-17-26 9z"/>
+  <path fill="#536cd0" d="M0 229c114 31 126 80 191 75 64-5 78 27 144 26 95-1 165-61 268-58v92H0z"/>
+  <path fill="url(#lake)" d="M0 337h600v130H0z"/>
+  <path stroke="#fffae6" stroke-width="3" stroke-linecap="round" d="M355 344h92m9 0h34m-61 11h32m9 0h48m-128 9h47m-37 19h56m-158-13h28M87 355h85m-30 16h44m-71 12h39m10 0h57m111 6h11"/>
+  <path stroke="#7497f0" stroke-width="3" stroke-linecap="round" d="M146 365h98m132-14h32m34 24h63m-97 19h107m-371 0h111"/>
+  <!-- Lake shore, trees and trail -->
+  <g fill="#3956ba">
+    <use href="#tree" transform="translate(58 358) scale(1.5 1.7)"/>
+    <use href="#tree" transform="translate(94 367) scale(.95 1.07)"/>
+    <use href="#tree" transform="translate(522 345) scale(1 1.05)"/>
+    <use href="#tree" transform="translate(492 363) scale(.8 .68)"/>
+    <path d="M0 301q45 7 66 33t73 16q22 11 27 17H0zm600 17q-76 2-90 27l-46 7h136z"/>
+  </g>
+  <g fill="#233d91">
+    <use href="#tree" transform="translate(559 372) scale(1.84 2.04)"/>
+    <use href="#tree" transform="translate(589 360) scale(1.1 1.33)"/>
+    <use href="#tree" transform="translate(6 355) scale(2.1 2.25)"/>
+    <path d="M0 336q33-16 60 19l36 70H0zm600-26q-38 8-55 34-60 7-83 30l-30 4 168 45z"/>
+  </g>
+  <path fill="#465fc5" d="M0 378q112 5 182 38c73 9 134 2 201-4 72-7 158-53 217-56v191H0z"/>
+  <path fill="#7596ef" d="M0 391c134 56 244 39 316 39 94 1 184-45 284-16v103H0z"/>
+  <path fill="#ffefce" d="M0 460c149 15 247-11 379-20 123-9 153 2 221 1v159H0z"/>
+  <path fill="#ffdbaf" d="M0 519q174 15 301-4 200-30 299-27v112H0zm0-58q115 12 272-10L0 489z"/>
+  <path fill="#eea97f" d="M0 565q241-38 356-32L0 600zm400-44 200-9v-25z"/>
+  <path fill="#aa7b7a" opacity=".62" d="M113 509l143-11 95-7 55-2 63 6-86 3-74 8-37-2z"/>
+  <g fill="#28459b">
+    <use href="#grass" transform="translate(25 452) scale(-1.25 1.25)"/>
+    <use href="#grass" transform="translate(59 463) rotate(42) scale(.9)"/>
+    <use href="#grass" transform="translate(575 439) scale(1.28)"/>
+    <path d="M0 435q83 5 133 39L0 492zm600-33q-51 22-106 44l106-6z"/>
+  </g>
+  <!-- Runner, far arm and leg -->
+  <path fill="#b14a30" d="M307 207q14-9 23 2l26 42 41-34 8-15 13-8 8-1q4 2-2 7l-4 3 11-1q6 2-1 9-4 14-21 16l-35 45q-16 19-30 6l-43-40z"/>
+  <path fill="#eb7747" d="M359 257l38-40 8-15 13-8 8-1q4 2-2 7l-4 3 11-1q6 2-1 9l-15 3-16 9z"/>
+  <path fill="#fbf6ed" d="M388 224l8-7 12 13-7 8z"/>
+  <path fill="#16265e" d="M246 292c-11 30-31 61-48 97-33-20-42-8-86-30l-10 22q50 35 102 49 17 3 29-15l66-85-4-22z"/>
+  <path fill="#253d8e" d="M140 371q33 8 58 18l30-58q-8 40-25 74-19-17-63-34Z"/>
+  <path fill="#fcf6ec" d="M135 368q-17-5-33-15l-15 20 37 22z"/>
+  <path stroke="#3854cc" stroke-width="3" d="m126 365-11 25m3-28-11 24"/>
+  <path fill="#ff582c" d="M108 356q-2 12-14 14 6 10-2 22l-3 19q-3 13-14 11-8-2-8-15l-3-18 9-34q7-23 21-14z"/>
+  <path fill="#fff8da" d="M90 339q-16 11-17 33l2 21 2 30q-12 1-13-18l-5-24 9-31q7-18 22-11z"/>
+  <path fill="#1b2a59" d="M75 342q-6 12-11 36l-2 9q6 36 11 36-11 1-13-17l-5-26 10-34q3-9 16-9z"/>
+  <path stroke="#fff4dd" stroke-width="3" d="m84 377 10 5m-11 2 10 5m-11 3 9 4"/>
+  <!-- Ponytail and face -->
+  <path fill="#152057" d="M305 127q-14-44-57-21c-36 20-50 55-105 33 19 34 57 39 86 29-20 13-32 14-53 12 46 24 92-26 104-37q12-10 23-5z"/>
+  <path fill="#283981" d="M297 123q-14-26-47-4c-25 16-40 49-87 33 48 28 76-9 98-18q15-12 36-11Z"/>
+  <path stroke="#19285d" stroke-width="3" stroke-linecap="round" d="M286 113c-54-53-93 70-162 15m139 19q-19 31-60 41"/>
+  <path fill="#ff612e" d="m284 134 9-22 10 3-10 23z"/>
+  <path fill="#d96640" d="M318 153q2 24-27 38l38 27 10-50z"/>
+  <path fill="#983f31" d="m311 171 26 15 2-18-21-15z"/>
+  <path fill="#ed8050" d="M311 144c0-28 41-35 48-8l1 13 5 9q3 3-5 4l-5 13q-2 8-13 4l-18-9-11-12z"/>
+  <path fill="#162253" d="M349 130q-6 14-19 17l-9 18q-31-3-31-31c0-37 64-40 71-1l-1 6z"/>
+  <path fill="#26367b" d="M304 128q17-22 42-10-23 2-42 10Z"/>
+  <path fill="#e56c45" d="M330 148q-7-10-11 0-1 8 9 11z"/>
+  <path stroke="#172150" stroke-width="2.3" stroke-linecap="round" d="m350 144 5-1m-2 6 .5 1.5m4 17q-4 1-6-2"/>
+  <path stroke="#fff4d8" stroke-width="4" stroke-linecap="round" d="m325 150 2 8"/>
+  <circle fill="#fff4d8" cx="325" cy="150" r="3.5"/>
+  <!-- Front leg and shoe -->
+  <path fill="#202e70" d="M251 276q-35 49 13 66c27 10 78 3 102 11 10 35 18 55 55 104l19-11-39-118q-6-16-20-18l-85-21z"/>
+  <path fill="#374ca0" d="M297 300q58 18 85 18 11 2 14 17l33 82-27-48q-19-37-39-36l-82-10z"/>
+  <path fill="#141e53" d="M249 316q15 20 69 19l56 12q2 36 35 77-31-26-43-71c-21-6-94 1-110-14z"/>
+  <path fill="#fffae9" d="m430 417-22 12 17 35 24-4z"/>
+  <path stroke="#3654ca" stroke-width="3" d="m413 436 21-11m-18 18 21-11"/>
+  <path fill="#ff582c" d="M418 458q11-5 18 2l8-12 9-2 29 20q19 3 21 14l-5 5-77-1q-13-14-3-26z"/>
+  <path fill="#fffcf0" d="M413 474q10-4 22 0l26 2q26 2 42-4 9 5 2 12l-26 5-63-2z"/>
+  <path fill="#172254" d="M415 484q66 5 90-5 4 5-4 8-18 8-52 3l-33-1z"/>
+  <path stroke="#fff8dd" stroke-width="3" d="m458 450-7 8m14-3-7 8m14-3-7 8"/>
+  <!-- Vest and near arm -->
+  <path fill="#cd5934" d="m263 263-4 16 45 15 8-32z"/>
+  <path fill="url(#shirt)" d="M301 183q13 13 30 11l15 32q9 16-13 25l-20 30c-29-5-48-21-86-5l23-38 19-37z"/>
+  <path fill="#d93924" d="M246 265q33-18 63-11l-20-10q33-12 40-37l-51 8z"/>
+  <path fill="#ed8050" d="M310 211q4-17-20-14l-66 10q-16 1-22 16l-24 46-15 9-9 12q0 6 7 2-3 8 4 6 3 4 10-2l9-10 4-12 38-37q64 3 84-26Z"/>
+  <path fill="#c85436" d="M222 229q49-2 77-17l11-1q-17 30-84 26l-38 37z"/>
+  <path fill="#182259" d="m182 260 6-11 15 12-9 8z"/>
+  <rect x="184" y="251" width="13" height="13" rx="4" transform="rotate(35 190 258)" fill="#273477" stroke="#fff4d6" stroke-width="2"/>
+  <path stroke="#ffaf69" stroke-width="5" stroke-linecap="round" d="M309 188q20 14 1 35m-75 48q25-10 46-1"/>
+  <!-- Foreground wildflowers -->
+  <path fill="#3855bf" d="M0 500q100 20 166 69l162 31H0zm600-11q-60 9-76 43-106 30-156 68h232z"/>
+  <g fill="#1a3078">
+    <use href="#grass" transform="translate(24 566) scale(-1.8 1.9)"/>
+    <use href="#grass" transform="translate(116 578) rotate(53) scale(1.2)"/>
+    <use href="#grass" transform="translate(569 566) rotate(24) scale(1.7)"/>
+    <use href="#grass" transform="translate(489 586) rotate(-5) scale(1.1)"/>
+    <path d="M0 515q31 30 69 36t152 49H0zm600 1q-72 34-202 84h202z"/>
+  </g>
+  <path stroke="#16245d" stroke-width="4" d="m58 588 20-70m6 79 22-39m403 30 13-75m28 47-4-27m-62 44-12-30"/>
+  <g fill="#ff7035">
+    <use href="#poppy" transform="translate(78 519) rotate(18)"/>
+    <use href="#poppy" transform="translate(106 559) rotate(29) scale(.72)"/>
+    <use href="#poppy" transform="translate(522 516) rotate(17) scale(1.2)"/>
+    <use href="#poppy" transform="translate(546 536) rotate(-7) scale(.7)"/>
+    <use href="#poppy" transform="translate(473 549) rotate(-42) scale(.8)"/>
+  </g>
+  <path filter="url(#paper)" opacity=".1" d="M0 0h600v600H0z"/>
+</svg>
