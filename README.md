@@ -17,7 +17,7 @@ Open [localhost:3000](http://localhost:3000).
 
 ## 2. Fill in the form
 
-`GET /` opens the form. Enter your weight in kilograms and height in metres.
+`GET /` opens the form. Enter your weight in kilograms. For height, enter `175` in centimetres or `1.75` in metres. A decimal comma also works.
 
 ![BMI form](docs/screenshots/form.png)
 
@@ -29,7 +29,7 @@ Open [localhost:3000](http://localhost:3000).
 
 ## 4. Calculate BMI
 
-The formula is `BMI = weight / (height * height)`. For 70 kg and 1.75 m, the result is **22.86 (Normal weight)**.
+The server treats heights of 10 or more as centimetres and divides them by 100. It then uses metres in `BMI = weight / (height * height)`. For 70 kg and 175 cm, the result is **22.86 (Normal weight)**.
 
 ![BMI result](docs/screenshots/result.png)
 
