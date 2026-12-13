@@ -1,13 +1,13 @@
 # Assignment 1 — BMI Calculator
 
-**Serikov Dias** · **SE-2513**
+**Serikov Dias, SE-2513**
 
-I used Node.js and Express to build a calculator that shows your body mass index (BMI) and weight category.
+The goal was to build a BMI calculator using Node.js and Express.
 
 ## 1. Start the server
 
 ```sh
-npm ci
+npm install
 npm start
 ```
 
@@ -17,22 +17,22 @@ Open [localhost:3000](http://localhost:3000).
 
 ## 2. Fill in the form
 
-`GET /` shows the form. Enter your weight in kilograms and height in metres.
+`GET /` opens the form. Enter your weight in kilograms and height in metres.
 
 ![BMI form](docs/screenshots/form.png)
 
 ## 3. Check the input
 
-`POST /calculate-bmi` checks both numbers. If a field is empty, zero or negative, the form shows an error.
+`POST /calculate-bmi` checks that both numbers are greater than zero. If the input is invalid, the server shows an error.
 
 ![Invalid weight and height](docs/screenshots/validation.png)
 
 ## 4. Calculate BMI
 
-The server divides weight by height squared. For 70 kg and 1.75 m, the result is **22.86 (Normal weight)**.
+The formula is `BMI = weight / (height * height)`. For 70 kg and 1.75 m, the result is **22.86 (Normal weight)**.
 
 ![BMI result](docs/screenshots/result.png)
 
-## What I learned
+## Summary
 
-I learned how to read form data with `req.body` and return the result as HTML. All seven [tests](docs/screenshots/tests.png) passed.
+The form sends two values to Express. The server reads them from `req.body`, checks them and returns the BMI and category.

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BMI Calculator</title>
+    <style>
+        body { margin: 20px; }
+        input, button { padding: 5px; }
+    </style>
+</head>
+<body>
+    <h1>BMI Calculator</h1>
+    <form action="/calculate-bmi" method="post">
+        <p>
+            <label for="weight">Weight (kg)</label><br>
+            <input id="weight" name="weight" inputmode="decimal" required>
+        </p>
+        <p>
+            <label for="height">Height (m)</label><br>
+            <input id="height" name="height" inputmode="decimal" required>
+        </p>
+        <button>Calculate BMI</button>
+    </form>
+</body>
+</html>

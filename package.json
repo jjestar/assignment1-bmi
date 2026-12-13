@@ -1,17 +1,12 @@
 {
   "name": "bmi-calculator",
   "version": "1.0.0",
-  "description": "Assignment 1 – a server-rendered adult BMI calculator using Node.js and Express",
-  "private": true,
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "test": "node --test"
+    "start": "node server.js"
   },
   "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "ejs": "^7.0.2",
     "express": "^5.3.0"
   }
 }

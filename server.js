@@ -1,43 +1,52 @@
 const express = require('express');
-const path = require('node:path');
-const { ranges, parseMeasurement, calculateBMI } = require('./bmi');
-
 const app = express();
-const port = 3000;
-
-app.set('view engine', 'ejs');
-app.set('views', path.join(__dirname, 'views'));
-app.locals.ranges = ranges;
 app.use(express.urlencoded({ extended: true }));
-app.use(express.static(path.join(__dirname, 'public')));
 
 app.get('/', (req, res) => {
-  res.render('index', { fields: {}, errors: {}, result: null });
+    res.sendFile(__dirname + '/index.html');
 });
 
 app.post('/calculate-bmi', (req, res) => {
-  const body = req.body || {};
-  const fields = {
-    weight: typeof body.weight === 'string' ? body.weight.trim() : '',
-    height: typeof body.height === 'string' ? body.height.trim() : ''
-  };
-  const weight = parseMeasurement(fields.weight);
-  const height = parseMeasurement(fields.height);
-  const errors = {};
-  if (weight === null) errors.weight = 'Enter a weight above 0 kg, for example 70.';
-  if (height === null) errors.height = 'Enter a height above 0 m, for example 1.75.';
+    const form = req.body || {};
+    const weight = readNumber(form.weight);
+    const height = readNumber(form.height);
 
-  let result = null;
-  if (weight !== null && height !== null) {
-    result = calculateBMI(weight, height);
-    if (!result) errors.height = 'These numbers are outside the calculation range.';
-  }
+    if (!weight || !height) {
+        return res.status(400).send(page('Enter two numbers greater than zero.'));
+    }
 
-  res.status(result ? 200 : 400).render('index', { fields, errors, result });
+    const result = weight / (height * height);
+    const bmi = Number(result.toPrecision(15)); // 18.499999999999996 becomes 18.5
+    if (!Number.isFinite(bmi) || bmi <= 0) {
+        return res.status(400).send(page('Check your weight and height.'));
+    }
+
+    const category = getCategory(bmi);
+    let value = bmi.toFixed(2);
+    // Keep 24.999 in the normal range instead of showing 25.00.
+    if (getCategory(Number(value)) !== category || value === '0.00') value = bmi;
+
+    res.send(page(`<h2>Your BMI is ${value}</h2>${category}`));
 });
 
-if (require.main === module) {
-  app.listen(port, () => console.log(`BMI Calculator running at http://localhost:${port}`));
+function readNumber(text) {
+    if (typeof text !== 'string') return null;
+    const number = Number(text.replace(',', '.'));
+    if (!Number.isFinite(number) || number <= 0) return null;
+    return number;
 }
 
-module.exports = app;
+function getCategory(bmi) {
+    if (bmi < 18.5) return '<mark style="background: lightblue">Underweight</mark>';
+    if (bmi < 25) return '<mark style="background: lightgreen">Normal weight</mark>';
+    if (bmi < 30) return '<mark style="background: yellow">Overweight</mark>';
+    return '<mark style="background: lightcoral">Obese</mark>';
+}
+
+function page(message) {
+    return `<meta name="viewport" content="width=device-width, initial-scale=1">
+            ${message}
+            <p><a href="/">Back to calculator</a></p>`;
+}
+
+app.listen(3000, () => console.log('Open http://localhost:3000'));
