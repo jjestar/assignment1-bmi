@@ -36,3 +36,5 @@ The formula is `BMI = weight / (height * height)`. For 70 kg and 1.75 m, the res
 ## Summary
 
 The form sends two values to Express. The server reads them from `req.body`, checks them and returns the BMI and category.
+
+AI Usage: AI was used to write readme, debug code and to summarize lectures
