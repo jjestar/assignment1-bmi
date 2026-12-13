@@ -9,15 +9,10 @@ app.get('/', (req, res) => {
 app.post('/calculate-bmi', (req, res) => {
     const form = req.body || {};
     const weight = readNumber(form.weight);
-    let height = readNumber(form.height);
+    const height = readNumber(form.height);
 
     if (!weight || !height) {
         return res.status(400).send(page('Enter two numbers greater than zero.'));
-    }
-
-    // Convert centimetres to metres before squaring the height.
-    if (height >= 10) {
-        height = height / 100;
     }
 
     const result = weight / (height * height);
@@ -31,11 +26,7 @@ app.post('/calculate-bmi', (req, res) => {
     // Keep 24.999 in the normal range instead of showing 25.00.
     if (getCategory(Number(value)) !== category || value === '0.00') value = bmi;
 
-    res.send(page(`
-        <p>${weight} kg at ${height} m</p>
-        <h2>Your BMI is ${value}</h2>
-        ${category}
-    `));
+    res.send(page(`<h2>Your BMI is ${value}</h2>${category}`));
 });
 
 function readNumber(text) {
